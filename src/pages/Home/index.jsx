@@ -266,7 +266,7 @@ export default function Home() {
         <div className="aim-drawer">
           <p>Peer Review under the responsibility of Cairo University.</p>
           <p>
-            <span>  Journal of Advanced Research</span>
+            <span>  Multidisciplinary Journal for Research (MJR)</span>
             (abbreviated as J. Adv. Res.) is an official journal of Cairo University. It is an applied/natural sciences, peer-reviewed journal with interdisciplinary activity. The journal aims to make significant contributions to applied research and knowledge across the globe through publication of original, high-quality research articles in the following fields:
           </p>
           <h5>1) Medicine</h5>

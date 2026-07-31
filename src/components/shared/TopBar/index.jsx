@@ -66,7 +66,7 @@ export default function TopBar() {
 									<div className="d-flex align-items-center justify-content-between">
 										<div>
 											<h3 className='d-flex align-items-center m-0 fs-5'>
-												Journal of Advanced Research
+												Multidisciplinary Journal for Research (MJR)
 												<span className='d-block ms-3 mt-1 text-muted fs-6 font-weight-normal'> | Open access</span>
 											</h3>
 										</div>

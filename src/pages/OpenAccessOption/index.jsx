@@ -110,7 +110,7 @@ const OpenAccessOption = () => {
                 {/* Introduction */}
                 <SectionHeading icon={<FileTextOutlined />}>Introduction</SectionHeading>
                 <div className="oao-note-box mb-4">
-                  Journal of Advanced Research is a peer reviewed, open access journal.
+                  Multidisciplinary Journal for Research (MJR) is a peer reviewed, open access journal.
                 </div>
 
                 {/* Open Access Licences */}

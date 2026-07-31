@@ -33,7 +33,7 @@ const JournalInsights = () => {
                       <div className="sd-card-right-col d-flex flex-column justify-content-center">
                         <h5 className="sd-right-heading mb-2">Peer Review under the responsibility of Cairo University.</h5>
                         <p className="sd-right-desc text-muted mb-2">
-                          <span>Journal of Advanced Research</span> (abbreviated as J. Adv. Res.) is an official journal of <span className="sd-text-highlight-gold">Cairo University</span>. It is an applied/natural sciences, peer-reviewed journal with interdisciplinary activity. The journal aims to make significant ...
+                          <span>Multidisciplinary Journal for Research </span> abbreviated as (MJR) is an official journal of <span className="sd-text-highlight-gold">Cairo University</span>. It is an applied/natural sciences, peer-reviewed journal with interdisciplinary activity. The journal aims to make significant ...
                         </p>
                         <a href="/about/aims-scope" className="sd-insight-text-link">View full aims & scope</a>
                       </div>
