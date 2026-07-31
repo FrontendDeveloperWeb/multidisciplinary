@@ -17,8 +17,8 @@ const ALL_COLLECTIONS = [
   {
     id: 1,
     type: 'Conference proceedings',
-    title: '12th International Scientific Conference "Innovations in Pharmacy Profession and Advancing Research" — Faculty of Pharmacy, Cairo University',
-    subtitle: 'Held 6–7 May 2025, Cairo, Egypt',
+    title: '12th International Scientific Conference "Innovations in Pharmacy Profession and Advancing Research" — Faculty of Pharmacy, xyz University',
+    subtitle: 'Held 6–7 May 2025, ',
     lastUpdate: 'August 2025',
     bgColor: 'bg-color-1',
   },
@@ -26,7 +26,7 @@ const ALL_COLLECTIONS = [
     id: 2,
     type: 'Conference proceedings',
     title: 'Abstracts from United Conference of Hepatogastroenterology and Infectious Disease (UCHID)',
-    subtitle: '22–24 September 2022, Cairo, Egypt',
+    subtitle: '22–24 September 2022, ',
     lastUpdate: 'November 2023',
     bgColor: 'bg-color-2',
   },
@@ -34,7 +34,7 @@ const ALL_COLLECTIONS = [
     id: 3,
     type: 'Special issue',
     title: 'Food and Drug Interaction with Gut Microbiota',
-    subtitle: '22–24 September 2022, Cairo, Egypt',
+    subtitle: '22–24 September 2022, ',
     editors: ['Prof. Mohamed A. Farag', 'Prof. Esra Capanoglu Güven', 'Prof. Ping Shao', 'Prof. Martin von Bergen'],
     lastUpdate: 'November 2023',
     bgColor: 'bg-color-3',
@@ -81,7 +81,7 @@ export default function SpecialIssueArticleCollection() {
           <div>
             <h5 className="mb-2">About this publication</h5>
             <p className="m-0">
-              This journal is published on behalf of Cairo University by Elsevier B.V., a leading global academic
+              This journal is published on behalf of xyz University by xyz B.V., a leading global academic
               publisher committed to advancing scientific knowledge. All content published within this journal—including
               research articles, reviews, figures, tables, supplementary materials, and editorial content—is protected
               under international copyright laws. All rights reserved. No part of this publication may be reproduced,

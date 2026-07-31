@@ -6,7 +6,7 @@ export const PeerReview = () => {
           <img src="../../../../public/assets/img/girl-img.png" alt="" />
         </div>
         <div>
-          <h2>Peer Review under the responsibility of Cairo University.</h2>
+          <h2>Peer Review under the responsibility of xyz University.</h2>
           <p >
             Journal of Advanced Research (abbreviated as J. Adv. Res.) is an
             official journal of Cairo University. It is an applied/natural

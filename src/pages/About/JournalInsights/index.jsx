@@ -31,7 +31,7 @@ const JournalInsights = () => {
                       </div>
                       <div className="sd-card-divider-line"></div>
                       <div className="sd-card-right-col d-flex flex-column justify-content-center">
-                        <h5 className="sd-right-heading mb-2">Peer Review under the responsibility of Cairo University.</h5>
+                        <h5 className="sd-right-heading mb-2">Peer Review under the responsibility of xyz University.</h5>
                         <p className="sd-right-desc text-muted mb-2">
                           <span>Multidisciplinary Journal for Research </span> abbreviated as (MJR) is an official journal of <span className="sd-text-highlight-gold">Cairo University</span>. It is an applied/natural sciences, peer-reviewed journal with interdisciplinary activity. The journal aims to make significant ...
                         </p>

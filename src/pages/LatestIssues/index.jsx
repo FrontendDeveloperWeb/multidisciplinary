@@ -14,7 +14,7 @@ const ALL_ARTICLES = [
   {
     id: 1,
     title: "Alginate oligosaccharides prevent and treat obesity by promoting brown fat thermogenesis rather than regulating gut microbiota",
-    authors: "Yuncong Xu, Jun Jiang, Tao Li, Qiaojuan Yan ... Shaoqing Yang",
+    authors: "Lorem Ispum",
     pages: "Pages 1–21",
     abstractSections: [
       { heading: "Introduction", text: "Spinal cord injury (SCI) stands as the primary cause of disability, still lacking a clear pathogenesis and effective treatment. The role of macrophages is particularly unclear in SCI, especially regarding cellular senescence. Additionally, the mechanisms driving macrophage senescence after SCI, the release of senescence-associated secretory phenotype (SASP) factors that affect the regenerative niche, and their contributions to SCI progression remain elusive." },
@@ -28,7 +28,7 @@ const ALL_ARTICLES = [
   {
     id: 2,
     title: "Structural bio-engineering structures in modern subtropical agricultural soils: A 2026 framework analysis",
-    authors: "Dr. Amara Sterling, Liam Vance, Zhao Taylor",
+    authors: "Lorem Ispum",
     pages: "Pages 22–45",
     abstractSections: [
       { heading: "Introduction", text: "Subtropical soil structures require precise structural bio-engineering to overcome modern erosion trends over dynamic weather cycles." },
@@ -42,7 +42,7 @@ const ALL_ARTICLES = [
   {
     id: 3,
     title: "Machine Learning models for real-time predictive degradation tracking in deep structural systems",
-    authors: "Marcus Vance, Elena Rostova, Kenji Tanaka",
+    authors: "Lorem Ispum",
     pages: "Pages 46–78",
     abstractSections: [
       { heading: "Introduction", text: "Structural tracking models traditionally rely on retrospective physical assessments, delaying key infrastructure interventions." },
@@ -64,7 +64,7 @@ const ALL_ARTICLES = [
   {
     id: 4,
     title: "Comparative evaluation of multi-crop integration matrices under extreme semi-arid climate shifts",
-    authors: "Sarah Jenkins, Ahmed Mansoor, Clara Dupont",
+    authors: "Lorem Ispum",
     pages: "Pages 79–102",
     abstractSections: [
       { heading: "Introduction", text: "Semi-arid agricultural regions are facing unprecedented temperature spikes, disrupting traditional crop cycles." },

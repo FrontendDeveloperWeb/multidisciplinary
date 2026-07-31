@@ -13,7 +13,7 @@ const ALL_ARTICLES = [
     {
         id: 1,
         title: "Alginate oligosaccharides prevent and treat obesity by promoting brown fat thermogenesis rather than regulating gut microbiota",
-        authors: "Yuncong Xu, Jun Jiang, Tao Li, Qiaojuan Yan ... Shaoqing Yang",
+        authors: "Lorem Ispum",
         pages: "Pages 1–21",
         abstractSections: [
             { heading: "Introduction", text: "Spinal cord injury (SCI) stands as the primary cause of disability, still lacking a clear pathogenesis and effective treatment. The role of macrophages is particularly unclear in SCI, especially regarding cellular senescence. Additionally, the mechanisms driving macrophage senescence after SCI, the release of senescence-associated secretory phenotype (SASP) factors that affect the regenerative niche, and their contributions to SCI progression remain elusive." },

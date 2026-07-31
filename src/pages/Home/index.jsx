@@ -180,7 +180,7 @@ export default function Home() {
           <div className="row">
             <div className="col-12 col-md-8">
               <h2>About the journal</h2>
-              <p>Peer Review under the responsibility of Cairo University.</p>
+              <p>Peer Review under the responsibility of xyz University.</p>
               <p><span className='text-bold'>Multidisciplinary Journal for Research</span> abbreviated as (MJR) is an official journal of <span> XYZ University</span>. It is an applied/natural sciences, peer-reviewed journal with interdisciplinary activity. The journal aims to make significant …</p>
 
               <p className='txt-dec cursor-pointer' onClick={showDrawer}>View full aims & scope</p>
@@ -264,10 +264,10 @@ export default function Home() {
         size="560px"
       >
         <div className="aim-drawer">
-          <p>Peer Review under the responsibility of Cairo University.</p>
+          <p>Peer Review under the responsibility of xyz University.</p>
           <p>
             <span>  Multidisciplinary Journal for Research (MJR)</span>
-            (abbreviated as J. Adv. Res.) is an official journal of Cairo University. It is an applied/natural sciences, peer-reviewed journal with interdisciplinary activity. The journal aims to make significant contributions to applied research and knowledge across the globe through publication of original, high-quality research articles in the following fields:
+            (abbreviated as J. Adv. Res.) is an official journal of xyz University. It is an applied/natural sciences, peer-reviewed journal with interdisciplinary activity. The journal aims to make significant contributions to applied research and knowledge across the globe through publication of original, high-quality research articles in the following fields:
           </p>
           <h5>1) Medicine</h5>
           <h5>1)  Pharmaceutical Sciences</h5>

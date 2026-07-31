@@ -30,7 +30,8 @@ export default function HeroSection() {
 
                   {/* MAIN HERO JOURNAL TITLES */}
                   <h1 className="sd-jb-main-heading-serif mb-3">
-                    <span className="sd-jb-italic-gold-brand">Journal</span> of Advanced Research
+                     
+                    <span className="sd-jb-italic-gold-brand">Multidisciplinary</span> Journal for Research (MJR)
                   </h1>
 
                   {/* DESCRIPTION SUBTEXT SUMMARY */}
