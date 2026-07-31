@@ -219,7 +219,7 @@ export default function Home() {
                 </div>
                 <div className="d-flex align-items-center mt-3">
                   <div className='user-avatar-img'>
-                    <img src="/assets/img/khaled.png" alt="" />
+                    <img src="/assets/img/img-placeholder.jpg" alt="" />
                   </div>
                   <div><h2 className='ms-4'>ABC XYZ </h2></div>
                 </div>

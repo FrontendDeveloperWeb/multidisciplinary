@@ -92,6 +92,11 @@ export default function TopBar() {
 
 										{/* LEFT NAV BAR */}
 										<div className="d-flex align-items-center gap-4 sd-nav-dropdown-group">
+											<div>
+												<Link to="/" className="sd-nav-item cursor-pointer">
+													Home
+												</Link>
+											</div>
 											<Dropdown menu={{ items: articlesItems }} trigger={['hover']} placement="bottomLeft">
 												<span className="sd-nav-item cursor-pointer">
 													Articles & Issues <DownOutlined className="sd-chevron-icon" />
