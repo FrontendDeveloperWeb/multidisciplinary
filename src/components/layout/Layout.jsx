@@ -10,14 +10,15 @@ import { getRouteMeta } from '../../router/index.jsx';
 
 export default function Layout({ children }) {
   const { pathname } = useLocation();
-  const { hero, stats, topbar } = getRouteMeta(pathname);
+  const { hero, stats } = getRouteMeta(pathname);
 
   return (
     <>
       <Header />
-      <main id="content">
+      <main id="content" className="sd-page-overflow-guard">
         <Suspense fallback={<PageLoader />}>
           {hero === 'standard' && <PageHero />}
+          {stats && <StatsBar />}
           {children}
         </Suspense>
       </main>

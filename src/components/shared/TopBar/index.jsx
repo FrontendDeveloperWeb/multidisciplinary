@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Dropdown, Button, Input } from 'antd';
 import { DownOutlined } from '@ant-design/icons';
+import CustomDrawer from '../Drawer/index.jsx';
 
 
 const articlesItems = [
@@ -28,6 +29,7 @@ const publishItems = [
 
 export default function TopBar() {
 	const [isSticky, setIsSticky] = useState(false);
+	const [isMenuOpen, setIsMenuOpen] = useState(false);
 	const sentinelRef = useRef(null);
 	const navigate = useNavigate();
 	useEffect(() => {
@@ -137,6 +139,19 @@ export default function TopBar() {
 											</a>
 										</div>
 
+									{/* Hamburger trigger — CSS-only visible below 1024px */}
+									<button
+										type="button"
+										className="sd-mobile-nav-toggle"
+										aria-label="Open journal menu"
+										aria-expanded={isMenuOpen}
+										onClick={() => setIsMenuOpen(true)}
+									>
+										<span />
+										<span />
+										<span />
+									</button>
+
 									</div>
 								</div>
 							</div>
@@ -145,6 +160,51 @@ export default function TopBar() {
 				</section>
 
 			</div>
+
+				<CustomDrawer
+					title="Articles & Issues"
+					open={isMenuOpen}
+					onClose={() => setIsMenuOpen(false)}
+				>
+					<div className="sd-mobile-drawer-search sd-search-composite-pill d-flex align-items-center mb-4">
+						<Input placeholder="Search in this journal" className="sd-search-pill-input" bordered={false} />
+						<button className="sd-search-pill-btn px-4">Search</button>
+					</div>
+
+					<div className="sd-mobile-drawer-link-group">
+						<h6 className="sd-mobile-drawer-group-title">Articles & Issues</h6>
+						<ul className="sd-mobile-drawer-nav">
+							{articlesItems.map((item) => (
+								<li key={item.key} onClick={() => setIsMenuOpen(false)}>{item.label}</li>
+							))}
+						</ul>
+					</div>
+
+					<div className="sd-mobile-drawer-link-group">
+						<h6 className="sd-mobile-drawer-group-title">About</h6>
+						<ul className="sd-mobile-drawer-nav">
+							{aboutItems.map((item) => (
+								<li key={item.key} onClick={() => setIsMenuOpen(false)}>{item.label}</li>
+							))}
+						</ul>
+					</div>
+
+					<div className="sd-mobile-drawer-link-group">
+						<h6 className="sd-mobile-drawer-group-title">Publish</h6>
+						<ul className="sd-mobile-drawer-nav">
+							{publishItems.map((item) => (
+								<li key={item.key} onClick={() => setIsMenuOpen(false)}>{item.label}</li>
+							))}
+						</ul>
+					</div>
+
+					<Button
+						className="sd-btn-submit-article w-100 mt-2"
+						onClick={() => { setIsMenuOpen(false); navigate('/login'); }}
+					>
+						Submit your article
+					</Button>
+				</CustomDrawer>
 		</>
 	);
 }

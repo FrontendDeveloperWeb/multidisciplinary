@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Button, Drawer } from 'antd';
-const CustomDrawer = ({ onClose, open, children, title, size }) => {
+const CustomDrawer = ({ onClose, open, children, title, size, ...rest }) => {
 
     return (
         <>
@@ -11,6 +11,7 @@ const CustomDrawer = ({ onClose, open, children, title, size }) => {
                 closable={{ 'aria-label': 'Close Button' }}
                 onClose={onClose}
                 open={open}
+                {...rest}
             >
                 {children}
             </Drawer>
