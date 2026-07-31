@@ -1,17 +1,11 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import CustomDrawer from '../shared/Drawer/index.jsx';
 
 
 
 export default function Header() {
   const naviagate = useNavigate();
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  const goTo = (path) => {
-    setIsMenuOpen(false);
-    naviagate(path);
-  };
 
   return (
     <header>
@@ -55,42 +49,9 @@ export default function Header() {
                 </li>
               </ul>
             </div>
-
-            {/* Hamburger trigger — CSS-only visible below 1024px (see .sd-mobile-nav-toggle) */}
-            <button
-              type="button"
-              className="sd-mobile-nav-toggle"
-              aria-label="Open menu"
-              aria-expanded={isMenuOpen}
-              onClick={() => setIsMenuOpen(true)}
-            >
-              <span />
-              <span />
-              <span />
-            </button>
           </div>
         </div>
       </div>
-
-      <CustomDrawer
-        title="Menu"
-        open={isMenuOpen}
-        onClose={() => setIsMenuOpen(false)}
-        placement="right"
-      >
-        <ul className="sd-mobile-drawer-nav">
-          <li><Link to="/journals-and-books" onClick={() => setIsMenuOpen(false)}>Journal & Books</Link></li>
-        </ul>
-        <div className="sd-mobile-drawer-utility">
-          <span>English</span>
-          <span>My account</span>
-          <span>Help</span>
-        </div>
-        <div className="sd-mobile-drawer-actions">
-          <button className="custom-btn transparent-btn w-100" onClick={() => goTo('/register')}>Register</button>
-          <button className="custom-btn yellow-btn w-100" onClick={() => goTo('/login')}>Sign In</button>
-        </div>
-      </CustomDrawer>
     </header>
   );
 }
